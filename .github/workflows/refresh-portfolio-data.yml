@@ -1,0 +1,86 @@
+name: Refresh portfolio data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout gh-pages
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build public GitHub data snapshot
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const api = 'https://api.github.com';
+          const headers = {
+            Accept: 'application/vnd.github+json',
+            Authorization: `Bearer ${process.env.GH_TOKEN}`,
+            'X-GitHub-Api-Version': '2022-11-28'
+          };
+          async function get(path) {
+            const response = await fetch(api + path, { headers });
+            if (!response.ok) {
+              const body = await response.text();
+              const error = new Error(`GitHub API ${response.status}: ${body}`);
+              error.status = response.status;
+              throw error;
+            }
+            return response.json();
+          }
+          async function main() {
+            const user = await get('/users/AisyarMC12');
+            const [repos, events] = await Promise.all([
+              get('/users/AisyarMC12/repos?per_page=100&sort=updated'),
+              get('/users/AisyarMC12/events/public?per_page=30')
+            ]);
+            let cursor = 0;
+            async function worker() {
+              while (cursor < repos.length) {
+                const index = cursor++;
+                const repo = repos[index];
+                try {
+                  const release = await get(`/repos/${repo.full_name}/releases/latest`);
+                  const asset = (release.assets || []).find(item => item.browser_download_url);
+                  repo.portfolioRelease = {
+                    none: false,
+                    url: asset?.browser_download_url || release.zipball_url || release.tarball_url || release.html_url,
+                    label: asset ? 'Download release' : 'Download source ZIP'
+                  };
+                } catch (error) {
+                  if (error.status === 404) repo.portfolioRelease = { none: true };
+                  else throw error;
+                }
+              }
+            }
+            await Promise.all(Array.from({ length: Math.min(5, repos.length) }, worker));
+            fs.writeFileSync('data.json', JSON.stringify({
+              generatedAt: new Date().toISOString(),
+              profile: user,
+              repos,
+              events
+            }, null, 2) + '\n');
+          }
+          main().catch(error => { console.error(error); process.exit(1); });
+          NODE
+      - name: Publish snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "No portfolio data changes."
+          else
+            git commit -m "Refresh portfolio data"
+            git push origin HEAD:main
+          fi
