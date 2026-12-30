@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10100f"><meta name="description" content="AisyarMC12 — independent developer. Explore projects, repositories, and recent GitHub activity.">
+<title>AisyarMC12 — Developer Portfolio</title>
+<style>
+:root{color-scheme:light;--bg:#f4efdf;--panel:#fffdf5;--panel2:#ffe45c;--line:#171717;--text:#171717;--muted:#555;--accent:#ff5b35;--accent2:#2457ff;--green:#167344;--radius:0px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 'JetBrains Mono',monospace}a{color:inherit;text-decoration:none}a:hover{color:var(--accent2);text-decoration:underline;text-decoration-thickness:2px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--line)}.brand{font-weight:950;letter-spacing:-.07em;font-size:21px}.brand span{color:var(--accent)}nav{display:flex;gap:26px;font-weight:800;font-size:13px;text-transform:uppercase}.pill{border:2px solid var(--line);color:var(--text);padding:7px 12px;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;background:var(--panel);box-shadow:4px 4px 0 var(--line)}.hero{padding:78px 0 60px;display:grid;grid-template-columns:1.4fr .6fr;gap:50px;align-items:center}.eyebrow{display:inline-block;background:var(--panel2);border:2px solid var(--line);padding:3px 9px;font-size:11px;font-weight:950;letter-spacing:.13em;text-transform:uppercase;box-shadow:3px 3px 0 var(--line)}.hero h1{font-size:clamp(46px,8vw,88px);line-height:.96;letter-spacing:-.085em;margin:22px 0;font-weight:950;text-transform:uppercase}.hero h1 em{font-style:normal;color:var(--accent2);text-shadow:3px 3px 0 var(--line)}.lead{max-width:650px;font-size:18px;font-weight:600}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:11px 17px;border:3px solid var(--line);font-weight:900;background:var(--panel);box-shadow:5px 5px 0 var(--line);transition:transform .12s,box-shadow .12s}.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--line);color:var(--text);text-decoration:none}.btn.primary{background:var(--accent);color:#171717}.profile{background:#8ee7d2;border:3px solid var(--line);padding:25px;text-align:center;box-shadow:9px 9px 0 var(--line);transform:rotate(1deg)}.avatar{width:112px;height:112px;border:3px solid var(--line);border-radius:0;box-shadow:5px 5px 0 var(--line)}.profile h2{font-size:22px;margin:13px 0 0;font-weight:950}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}.stat{background:var(--panel);border:2px solid var(--line);padding:12px 5px;box-shadow:3px 3px 0 var(--line)}.stat b{display:block;font-size:23px;color:var(--accent)}.stat span{font-size:10px;font-weight:900;color:var(--muted)}section{padding:38px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section-head h2{font-size:clamp(25px,4vw,36px);letter-spacing:-.06em;margin:8px 0 0;font-weight:950;text-transform:uppercase}.section-head p{margin:0;font-weight:700;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--panel);border:3px solid var(--line);padding:19px;min-width:0;box-shadow:6px 6px 0 var(--line);transition:transform .13s,box-shadow .13s}.card:nth-child(3n+2){background:#ffe45c}.card:nth-child(3n){background:#ffb9a7}.card:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--line)}.repo-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.repo-name{font-size:17px;font-weight:950;overflow-wrap:anywhere}.visibility{font-size:10px;font-weight:950;border:2px solid var(--line);padding:2px 7px;background:var(--panel)}.desc{font-weight:600;min-height:48px;font-size:13px}.meta{display:flex;gap:14px;flex-wrap:wrap;font-weight:800;font-size:12px;margin-top:14px}.dot{display:inline-block;width:9px;height:9px;border:1px solid var(--line);background:var(--accent2);margin-right:5px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.tag{font-size:10px;font-weight:900;background:var(--panel);border:1.5px solid var(--line);padding:3px 8px}.activity-list{display:grid;gap:12px}.event{display:flex;gap:14px;align-items:flex-start}.event-mark{width:13px;height:13px;border:2px solid var(--line);background:var(--accent);margin-top:9px;flex:none}.event-body{background:var(--panel);border:3px solid var(--line);padding:13px 16px;flex:1;min-width:0;box-shadow:5px 5px 0 var(--line)}.event-body strong{overflow-wrap:anywhere;font-weight:900}.event-body p{margin:3px 0 0;color:var(--muted);font-size:12px;font-weight:700}.empty{font-weight:700;padding:22px;border:3px dashed var(--line);background:var(--panel)}.stack{display:flex;flex-wrap:wrap;gap:11px}.stack span{background:var(--panel2);border:2px solid var(--line);padding:8px 12px;font-weight:900;box-shadow:3px 3px 0 var(--line)}.footer{border-top:3px solid var(--line);padding:28px 0 42px;font-weight:700;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:58px 0 38px}.profile{max-width:430px}.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}nav{gap:12px;font-size:10px}.nav{height:65px}.nav .pill{display:none}.grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.hero h1{font-size:48px}.lead{font-size:16px}}
+
+.repo-card{cursor:pointer;position:relative}.repo-card:focus-visible{outline:4px solid var(--accent2);outline-offset:4px}
+.repo-card .repo-name{display:inline-block}.repo-release{margin-top:14px;padding-top:12px;border-top:2px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.repo-release .btn{font-size:11px;padding:7px 10px;box-shadow:3px 3px 0 var(--line)}.no-release{font-size:11px;font-weight:950;text-transform:uppercase;letter-spacing:.04em}.repo-hint{font-size:10px;font-weight:950;text-transform:uppercase;letter-spacing:.08em;margin-top:12px;display:inline-block;border-bottom:2px solid var(--line)}
+dialog.repo-dialog{width:min(720px,calc(100% - 28px));max-height:min(86vh,850px);padding:0;border:3px solid var(--line);background:var(--panel);color:var(--text);box-shadow:10px 10px 0 var(--line)}
+dialog.repo-dialog::backdrop{background:rgba(15,15,15,.72);backdrop-filter:blur(3px)}
+.dialog-head{background:var(--panel2);padding:20px 24px;border-bottom:3px solid var(--line);display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.dialog-head h2{margin:0;font-size:clamp(22px,5vw,34px);line-height:1.1;overflow-wrap:anywhere;font-weight:950}
+.dialog-close{border:2px solid var(--line);background:var(--panel);font-size:20px;font-weight:950;width:38px;height:38px;cursor:pointer;flex:none;box-shadow:3px 3px 0 var(--line)}
+.dialog-content{padding:22px 24px;overflow:auto}.dialog-desc{font-weight:650;margin-top:0}.dialog-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:9px;margin:18px 0}
+.dialog-stat{border:2px solid var(--line);padding:10px;background:#ffe45c}.dialog-stat b{display:block;font-size:20px}.dialog-stat span{font-size:10px;font-weight:900;text-transform:uppercase}
+.dialog-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:16px 0}.dialog-meta div{border:1.5px solid var(--line);padding:8px 10px;font-size:12px;overflow-wrap:anywhere}.dialog-meta b{display:block;font-size:10px;text-transform:uppercase;color:var(--muted)}
+.dialog-links{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.readme{border-top:3px solid var(--line);padding-top:16px;margin-top:18px}.readme h3{font-size:18px;margin:0 0 8px}.readme .markdown-body{background:#fffdf5;color:#171717;padding:18px;border:2px solid var(--line);font-size:14px;max-width:100%;overflow-wrap:anywhere}.readme .markdown-body pre{max-height:360px;overflow:auto;background:#f4efdf;border:2px solid var(--line);padding:12px}.readme .markdown-body img{max-width:100%;height:auto}.readme .markdown-body table{display:block;max-width:100%;overflow:auto}.readme .markdown-body a{color:#2457ff}
+@media(max-width:520px){.dialog-head,.dialog-content{padding:16px}.dialog-meta{grid-template-columns:1fr}}
+
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5.8.1/github-markdown.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="wrap nav"><a class="brand" href="#">AISYAR<span>MC12</span></a><nav><a href="#about">About</a><a href="#repositories">Repositories</a><a href="#activity">Activity</a></nav><a class="pill" href="https://github.com/AisyarMC12">GitHub ↗</a></header>
+<main class="wrap">
+<section class="hero" id="about"><div><div class="eyebrow">Independent developer · GitHub profile</div><h1>Building things.<br><em>Learning always.</em></h1><p class="lead" id="bio">Exploring software development across Minecraft projects, systems, Android, and the web. This page brings my public repositories and GitHub activity together.</p><div class="actions"><a class="btn primary" href="#repositories">Explore repositories ↓</a><a class="btn" href="https://github.com/AisyarMC12">Open GitHub ↗</a></div></div><aside class="profile"><img class="avatar" src="https://github.com/AisyarMC12.png" alt="AisyarMC12 avatar"><h2>@AisyarMC12</h2><div class="muted" id="display-name">Aisyar Al Hadani Roby</div><div class="stats"><div class="stat"><b id="repos">—</b><span>PUBLIC REPOS</span></div><div class="stat"><b id="followers">—</b><span>FOLLOWERS</span></div><div class="stat"><b id="following">—</b><span>FOLLOWING</span></div></div><p class="muted" id="location"></p></aside></section>
+
+<dialog class="repo-dialog" id="repo-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-head"><div><div class="eyebrow">Repository details</div><h2 id="dialog-title">Repository</h2></div><button class="dialog-close" id="dialog-close" type="button" aria-label="Close dialog">×</button></div>
+  <div class="dialog-content" id="dialog-content"><p>Loading repository information…</p></div>
+</dialog>
+
+<section id="repositories"><div class="section-head"><div><div class="eyebrow">Explore my work</div><h2>Public repositories</h2></div><p id="repo-status" aria-live="polite">Loading repositories…</p></div><div class="grid" id="repo-grid"><div class="empty">Fetching public repositories from GitHub…</div></div></section>
+<section id="activity"><div class="section-head"><div><div class="eyebrow">What changed recently</div><h2>Recent commits & activity</h2></div><p>Public GitHub events</p></div><div class="activity-list" id="activity-list"><div class="empty">Loading recent activity…</div></div></section>
+<section><div class="section-head"><div><div class="eyebrow">Tools I explore</div><h2>Tech interests</h2></div></div><div class="stack"><span>Rust</span><span>Android / NDK</span><span>JavaScript</span><span>TypeScript</span><span>HTML & CSS</span><span>Git & GitHub</span><span>Node.js</span><span>Python</span><span>Minecraft shaders</span></div></section>
+</main>
+<footer class="wrap footer"><span>© <span id="year"></span> AisyarMC12 · Built with curiosity.</span><span>Data from the public GitHub API · <a href="https://github.com/AisyarMC12">View profile ↗</a></span></footer>
+<script>
+const user='AisyarMC12', api='https://api.github.com';
+document.getElementById('year').textContent=new Date().getFullYear();
+const number=n=>new Intl.NumberFormat().format(n||0);
+async function get(path){const r=await fetch(api+path,{headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw Error('GitHub API: '+r.status);return r.json()}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+let portfolioData;
+async function loadSnapshot(){if(!portfolioData){const response=await fetch('./data.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data snapshot is not ready ('+response.status+').');portfolioData=await response.json()}return portfolioData}
+async function loadProfile(){try{const p=(await loadSnapshot()).profile;document.getElementById('display-name').textContent='Aisyar Al Hadani Roby';document.getElementById('bio').textContent=p.bio||'Exploring software development and building projects in public.';document.querySelector('.avatar').src=p.avatar_url;document.getElementById('repos').textContent=number(p.public_repos);document.getElementById('followers').textContent=number(p.followers);document.getElementById('following').textContent=number(p.following);document.getElementById('location').textContent=p.location||''}catch(e){document.getElementById('location').textContent='Data GitHub belum tersedia. Jalankan workflow Refresh portfolio data di tab Actions.'}}
+async function loadRepos(){const grid=document.getElementById('repo-grid'),status=document.getElementById('repo-status');try{const repos=(await loadSnapshot()).repos||[];repos.sort((a,b)=>new Date(b.updated_at)-new Date(a.updated_at));status.textContent=repos.length+' public repositories';if(!repos.length){grid.innerHTML='<div class="empty">No public repositories found.</div>';return}grid.innerHTML=repos.map(r=>{const release=r.portfolioRelease;const releaseHtml=release&&!release.none?'<div class="repo-release"><a class="btn primary" href="'+esc(release.url)+'" target="_blank" rel="noopener noreferrer">'+esc(release.label||'Download release')+'</a></div>':release&&release.none?'<div class="repo-release"><span class="no-release">Tidak ada release</span></div>':'<div class="repo-release"><span class="no-release">Release belum diperiksa</span></div>';return '<article class="card repo-card" data-repo="'+esc(r.full_name)+'" tabindex="0" role="button" aria-label="View details for '+esc(r.name)+'"><div class="repo-top"><span class="repo-name">'+esc(r.name)+'</span><span class="visibility">PUBLIC</span></div><p class="desc">'+esc(r.description||'No description provided yet.')+'</p><div class="meta"><span>★ '+number(r.stargazers_count)+'</span><span>⑂ '+number(r.forks_count)+'</span>'+(r.language?'<span><i class="dot"></i>'+esc(r.language)+'</span>':'')+'</div><div class="tags">'+(r.topics||[]).slice(0,4).map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div>'+releaseHtml+'<span class="repo-hint">Click to view details ↗</span></article>'}).join('')}catch(e){status.textContent='Data belum tersedia';grid.innerHTML='<div class="empty">Data portfolio belum dibuat. Buka GitHub → Actions → Refresh portfolio data → Run workflow. Setelah selesai, refresh halaman ini.</div>'}}
+async function loadActivity(){const list=document.getElementById('activity-list');try{const events=(await loadSnapshot()).events||[];const pushes=events.filter(e=>e.type==='PushEvent'&&e.payload&&e.payload.commits&&e.payload.commits.length).slice(0,12);if(!pushes.length){list.innerHTML='<div class="empty">No recent public push events were returned. New public commits will appear here when GitHub reports them.</div>';return}list.innerHTML=pushes.map(e=>{const commits=e.payload.commits.slice(-3).reverse();return commits.map(c=>'<div class="event"><span class="event-mark"></span><div class="event-body"><strong><a href="https://github.com/'+esc(e.repo.name)+'/commit/'+esc(c.sha)+'" target="_blank" rel="noreferrer">'+esc((c.message||'Commit').split('\n')[0])+'</a></strong><p>'+esc(e.repo.name)+' · '+new Date(e.created_at).toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})+'</p></div></div>').join('')}).join('')}catch(e){list.innerHTML='<div class="empty">Data aktivitas belum tersedia. Jalankan workflow Refresh portfolio data di tab Actions.</div>'}}
+
+loadProfile();loadRepos();loadActivity();
+</script>
+
+<script type="module">
+  import { gsap } from "https://cdn.jsdelivr.net/npm/gsap@3.14.2/+esm";
+  import { animate, inView, stagger } from "https://cdn.jsdelivr.net/npm/motion@12.23.24/+esm";
+  import Lenis from "https://cdn.jsdelivr.net/npm/lenis@1.3.11/+esm";
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Lenis: smooth, accessible page scrolling.
+  if (!reduceMotion) {
+    const lenis = new Lenis({ smoothWheel: true, lerp: 0.1 });
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+    requestAnimationFrame(raf);
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (target) {
+          event.preventDefault();
+          lenis.scrollTo(target, { offset: -18 });
+        }
+      });
+    });
+  }
+
+  // GSAP: introduce the hero without delaying the content.
+  if (!reduceMotion) {
+    gsap.from(".eyebrow, .hero h1, .hero .lead, .hero .actions", {
+      y: 24, opacity: 0, duration: 0.7, stagger: 0.12, ease: "power3.out"
+    });
+    gsap.from(".profile", {
+      y: 28, rotate: 5, opacity: 0, duration: 0.9, delay: 0.2, ease: "back.out(1.5)"
+    });
+  }
+
+  // Motion: reveal sections and repository/activity cards as they enter view.
+  if (!reduceMotion) {
+    document.querySelectorAll("section:not(.hero)").forEach((section) => {
+      inView(section, () => {
+        animate(section, { opacity: [0, 1], y: [22, 0] }, {
+          duration: 0.65, easing: [0.22, 1, 0.36, 1]
+        });
+      }, { amount: 0.12, once: true });
+    });
+
+    const observeCards = () => {
+      const cards = document.querySelectorAll(".card:not([data-motion-ready])");
+      cards.forEach((card) => {
+        card.dataset.motionReady = "true";
+        inView(card, () => {
+          animate(card, { opacity: [0, 1], y: [18, 0] }, {
+            duration: 0.45, easing: "ease-out"
+          });
+        }, { amount: 0.1, once: true });
+      });
+    };
+    observeCards();
+    const repoGrid = document.getElementById("repo-grid");
+    new MutationObserver(observeCards).observe(repoGrid, { childList: true });
+  }
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+<script>
+(() => {
+  const dialog = document.getElementById("repo-dialog");
+  const content = document.getElementById("dialog-content");
+  const title = document.getElementById("dialog-title");
+  const close = () => dialog.close();
+  document.getElementById("dialog-close").addEventListener("click", close);
+  dialog.addEventListener("click", (event) => { if (event.target === dialog) close(); });
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape" && dialog.open) close(); });
+
+  function decodeReadme(encoded) {
+    const bytes = Uint8Array.from(atob(encoded.replace(/\s/g, "")), c => c.charCodeAt(0));
+    return new TextDecoder().decode(bytes);
+  }
+  function date(value) {
+    return value ? new Date(value).toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric"}) : "—";
+  }
+  async function showRepository(fullName) {
+    const card = document.querySelector('[data-repo="' + CSS.escape(fullName) + '"]');
+    const repoName = fullName.split("/").pop();
+    title.textContent = repoName;
+    content.innerHTML = "<p>Loading repository details…</p>";
+    if (!dialog.open) dialog.showModal();
+    try {
+      const snapshot = await loadSnapshot();
+      const r = (snapshot.repos || []).find(repo => repo.full_name === fullName);
+      if (!r) throw new Error("Repository is not present in the current portfolio snapshot.");
+      const readmeUrl = "https://raw.githubusercontent.com/" + encodeURIComponent(r.full_name).replace("%2F", "/") + "/" + encodeURIComponent(r.default_branch || "main") + "/README.md";
+      let readme = "README is not available for this repository.";
+      try {
+        const response = await fetch(readmeUrl, { cache: "no-store" });
+        if (response.ok) readme = await response.text();
+      } catch (_) {}
+      const topics = (r.topics || []).map(t => '<span class="tag">' + esc(t) + '</span>').join("");
+      title.textContent = r.full_name;
+      content.innerHTML =
+        '<p class="dialog-desc">' + esc(r.description || "No description provided.") + '</p>' +
+        '<div class="dialog-stats">' +
+          '<div class="dialog-stat"><b>★ ' + number(r.stargazers_count) + '</b><span>Stars</span></div>' +
+          '<div class="dialog-stat"><b>⑂ ' + number(r.forks_count) + '</b><span>Forks</span></div>' +
+          '<div class="dialog-stat"><b>' + number(r.watchers_count) + '</b><span>Watchers</span></div>' +
+          '<div class="dialog-stat"><b>' + number(r.open_issues_count) + '</b><span>Open issues</span></div>' +
+        '</div>' +
+        '<div class="tags">' + (topics || '<span class="tag">No topics</span>') + '</div>' +
+        '<div class="dialog-meta">' +
+          '<div><b>Language</b>' + esc(r.language || "Not specified") + '</div>' +
+          '<div><b>Default branch</b>' + esc(r.default_branch || "—") + '</div>' +
+          '<div><b>Created</b>' + date(r.created_at) + '</div>' +
+          '<div><b>Last updated</b>' + date(r.updated_at) + '</div>' +
+          '<div><b>License</b>' + esc(r.license ? r.license.name : "Not specified") + '</div>' +
+          '<div><b>Visibility</b>' + esc(r.visibility || (r.private ? "Private" : "Public")) + '</div>' +
+        '</div>' +
+        '<div class="dialog-links"><a class="btn primary" href="' + esc(r.html_url) + '" target="_blank" rel="noreferrer">Open on GitHub ↗</a>' +
+          (r.homepage ? '<a class="btn" href="' + esc(r.homepage) + '" target="_blank" rel="noreferrer">Project website ↗</a>' : '') +
+        '</div>' +
+        '<div class="readme"><h3>README</h3><article class="markdown-body" id="repo-readme">' + esc(readme) + '</article></div>';
+      const readmeNode = document.getElementById("repo-readme");
+      if (readmeNode && window.marked && window.DOMPurify) {
+        const renderedMarkdown = window.marked.parse(readme, { breaks: true, gfm: true });
+        readmeNode.innerHTML = window.DOMPurify.sanitize(renderedMarkdown, {
+          USE_PROFILES: { html: true },
+          ADD_ATTR: ["target", "rel"]
+        });
+        readmeNode.querySelectorAll("a").forEach(link => {
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+        });
+      }
+    } catch (error) {
+      content.innerHTML = '<p>Could not load repository details. <a href="https://github.com/' + esc(fullName) + '" target="_blank" rel="noreferrer">Open repository on GitHub ↗</a></p>';
+    }
+  }
+  const grid = document.getElementById("repo-grid");
+  grid.addEventListener("click", event => {
+    if (event.target.closest("a")) return;
+    const card = event.target.closest("[data-repo]");
+    if (card) showRepository(card.dataset.repo);
+  });
+  grid.addEventListener("keydown", event => {
+    if ((event.key === "Enter" || event.key === " ") && event.target.matches("[data-repo]")) {
+      event.preventDefault();
+      showRepository(event.target.dataset.repo);
+    }
+  });
+})();
+</script>
+
+</body></html>
