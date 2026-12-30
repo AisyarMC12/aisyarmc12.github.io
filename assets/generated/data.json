@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T07:14:08.201Z",
+  "generatedAt": "2026-12-30T16:50:18.209Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-29T07:14:08.000Z",
-    "to": "2026-12-29T07:14:08.201Z"
+    "from": "2025-12-30T16:50:18.000Z",
+    "to": "2026-12-30T16:50:18.209Z"
   },
   "user": {
     "login": "AisyarMC12",
-    "name": "Aisyar MC",
+    "name": "Aisyar Al Hadani Roby",
     "url": "https://github.com/AisyarMC12",
-    "repositories": 2,
-    "followers": 1
+    "repositories": 4,
+    "followers": 2
   },
   "totals": {
-    "contributions": 95,
-    "commits": 83,
+    "contributions": 227,
+    "commits": 214,
     "pullRequests": 6,
     "issues": 1,
     "reviews": 0,
@@ -22,14 +22,8 @@
     "stars": 0,
     "forks": 0
   },
-  "divergence": "1.262130",
+  "divergence": "1.627206",
   "calendar": [
-    {
-      "date": "2025-12-29",
-      "contributionCount": 0,
-      "weekday": 1,
-      "weekIndex": 0
-    },
     {
       "date": "2025-12-30",
       "contributionCount": 0,
@@ -2066,13 +2060,13 @@
     },
     {
       "date": "2026-12-04",
-      "contributionCount": 2,
+      "contributionCount": 3,
       "weekday": 5,
       "weekIndex": 48
     },
     {
       "date": "2026-12-05",
-      "contributionCount": 2,
+      "contributionCount": 3,
       "weekday": 6,
       "weekIndex": 48
     },
@@ -2084,13 +2078,13 @@
     },
     {
       "date": "2026-12-07",
-      "contributionCount": 2,
+      "contributionCount": 4,
       "weekday": 1,
       "weekIndex": 49
     },
     {
       "date": "2026-12-08",
-      "contributionCount": 13,
+      "contributionCount": 26,
       "weekday": 2,
       "weekIndex": 49
     },
@@ -2108,7 +2102,7 @@
     },
     {
       "date": "2026-12-11",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "weekday": 5,
       "weekIndex": 49
     },
@@ -2120,13 +2114,13 @@
     },
     {
       "date": "2026-12-13",
-      "contributionCount": 4,
+      "contributionCount": 7,
       "weekday": 0,
       "weekIndex": 50
     },
     {
       "date": "2026-12-14",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "weekday": 1,
       "weekIndex": 50
     },
@@ -2138,13 +2132,13 @@
     },
     {
       "date": "2026-12-16",
-      "contributionCount": 2,
+      "contributionCount": 4,
       "weekday": 3,
       "weekIndex": 50
     },
     {
       "date": "2026-12-17",
-      "contributionCount": 22,
+      "contributionCount": 44,
       "weekday": 4,
       "weekIndex": 50
     },
@@ -2180,7 +2174,7 @@
     },
     {
       "date": "2026-12-23",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "weekday": 3,
       "weekIndex": 51
     },
@@ -2192,32 +2186,38 @@
     },
     {
       "date": "2026-12-25",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "weekday": 5,
       "weekIndex": 51
     },
     {
       "date": "2026-12-26",
-      "contributionCount": 3,
+      "contributionCount": 5,
       "weekday": 6,
       "weekIndex": 51
     },
     {
       "date": "2026-12-27",
-      "contributionCount": 33,
+      "contributionCount": 34,
       "weekday": 0,
       "weekIndex": 52
     },
     {
       "date": "2026-12-28",
-      "contributionCount": 4,
+      "contributionCount": 5,
       "weekday": 1,
       "weekIndex": 52
     },
     {
       "date": "2026-12-29",
-      "contributionCount": 0,
+      "contributionCount": 44,
       "weekday": 2,
+      "weekIndex": 52
+    },
+    {
+      "date": "2026-12-30",
+      "contributionCount": 36,
+      "weekday": 3,
       "weekIndex": 52
     }
   ],
@@ -2225,15 +2225,28 @@
     {
       "name": "GLSL",
       "bytes": 180051,
-      "percent": 91.61315599336501
+      "percent": 81.80157832327004
+    },
+    {
+      "name": "HTML",
+      "bytes": 23573,
+      "percent": 10.709791147033034
     },
     {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 8.386844006634984
+      "percent": 7.48863052969692
     }
   ],
   "repositories": [
+    {
+      "name": "aisyarmc12.github.io",
+      "url": "https://github.com/AisyarMC12/aisyarmc12.github.io",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML"
+    },
     {
       "name": "choclite-shader",
       "url": "https://github.com/AisyarMC12/choclite-shader",
@@ -2243,12 +2256,12 @@
       "language": "GLSL"
     },
     {
-      "name": "AisyarMC12",
-      "url": "https://github.com/AisyarMC12/AisyarMC12",
-      "description": "My Github Profile Readme.",
+      "name": "the-unseen",
+      "url": "https://github.com/AisyarMC12/the-unseen",
+      "description": "Its a horror addon for survival world.",
       "stars": 0,
       "forks": 0,
-      "language": "JavaScript"
+      "language": "—"
     }
   ]
 }
